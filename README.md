@@ -1,7 +1,5 @@
 <!-- ### Hi there 👋 -->
 
-<img align="center" src="/github-metrics.svg" alt="Metrics" width="400">
-
 ![](./profile-3d-contrib/profile-green-animate.svg)
 
 <!--
